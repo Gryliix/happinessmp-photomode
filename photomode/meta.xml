@@ -1,0 +1,7 @@
+<meta type="lua">
+    <file src="UI/photo.html" />
+    <file src="UI/photo.css" />
+    <file src="UI/photo.js" />
+    <script type="client" src="config.lua" />
+    <script type="client" src="client/photo.lua" />
+</meta>
